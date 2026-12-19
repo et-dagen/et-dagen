@@ -71,6 +71,11 @@ export default defineNuxtConfig({
     scan: false,
   },
 
+  // Nuxt 4 turns this check on; the code is not written for it yet
+  typescript: {
+    tsConfig: { compilerOptions: { noUncheckedIndexedAccess: false } },
+  },
+
   css: ['@/assets/scss/main.scss', '@/assets/css/admin.css'],
 
   vite: {
@@ -139,7 +144,6 @@ export default defineNuxtConfig({
   },
 
   i18n: {
-    lazy: false,
     langDir: 'locales',
     strategy: 'prefix_except_default',
     // the alternate and canonical links need an absolute origin; NUXT_PUBLIC_I18N_BASE_URL overrides it
@@ -160,11 +164,9 @@ export default defineNuxtConfig({
       },
     ],
     defaultLocale: 'no',
-    // relative to the i18n/ directory (@nuxtjs/i18n v9)
+    // relative to the i18n/ directory (@nuxtjs/i18n v10)
     vueI18n: '../config/i18n.config.ts',
     detectBrowserLanguage: false,
-    // the site has no v-t directives; set explicitly, since the default is deprecated
-    bundle: { optimizeTranslationDirective: false },
   },
 
   // enable nuxt devtools

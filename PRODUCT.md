@@ -38,7 +38,7 @@ mistakes, including people who joined the IT group this year.
 
 ## Capabilities and Constraints
 
-- Nuxt 3 and Vuetify 3, with the theme in `config/vuetify/`. The front end talks only to the
+- Nuxt 4 and Vuetify 3, with the theme in `config/vuetify/`. The front end talks only to the
   site's own API (`/api/v1`, later v2).
 - Components and composables will be reshaped later (#557, #533). Admin work now should fix
   structure and flows and keep styling inside the existing theme and Vuetify, without rewriting
