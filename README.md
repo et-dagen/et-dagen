@@ -1,6 +1,6 @@
 # etdagen.no
 
-The second version of the [E&T-dagen website](https://etdagen.no). This time built with Nuxt 3 instead of Django.
+The second version of the [E&T-dagen website](https://etdagen.no). This time built with Nuxt 4 instead of Django.
 
 **_NB!_** _You can find further reading materials in the [Repository Wiki](https://github.com/et-dagen/et-dagen/wiki) if the content in this README is not satisfactory_
 
@@ -8,7 +8,7 @@ How the code is structured is in [ARCHITECTURE.md](ARCHITECTURE.md). Coding agen
 
 ## Getting started
 
-Look at the [Nuxt 3 documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+Look at the [Nuxt 4 documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
 
 ### Pre-requisites
 

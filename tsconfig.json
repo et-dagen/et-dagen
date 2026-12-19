@@ -2,6 +2,9 @@
   // https://nuxt.com/docs/guide/concepts/typescript
   "extends": "./.nuxt/tsconfig.json",
   "files": ["./models/Meta.d.ts"],
+  // Nuxt 4 leaves server/ out of its generated config, so the files are listed here
+  "include": ["./.nuxt/nuxt.d.ts", "./.nuxt/nuxt.node.d.ts", "./**/*"],
+  "exclude": ["./node_modules", "./.output", "./dist"],
   // a component used without an import is an error, not an unknown element (#583)
   "vueCompilerOptions": { "checkUnknownComponents": true }
 }

@@ -1,7 +1,8 @@
 // Ratchet config for the *gating* typecheck (`bun run typecheck`).
 //
 // It inherits Nuxt's generated config verbatim — including the auto-import and
-// module type augmentations under .nuxt/ — and adds no overrides. Because plain
+// module type augmentations under .nuxt/ — except for the file list: Nuxt 4 leaves
+// server/ out of its generated config, so the files are listed here. Because plain
 // `tsc` does not parse Vue SFCs, this checks the whole plain-TypeScript surface
 // of the app (server/, stores/, composables/, middleware/, plugins/, models/,
 // config/) and silently skips .vue files.
@@ -15,5 +16,7 @@
 // Note this cannot live in the root tsconfig.json: that one pins
 // `files: ["./models/Meta.d.ts"]`, which narrows the program to a single file.
 {
-  "extends": "./.nuxt/tsconfig.json"
+  "extends": "./.nuxt/tsconfig.json",
+  "include": ["./.nuxt/nuxt.d.ts", "./.nuxt/nuxt.node.d.ts", "./**/*"],
+  "exclude": ["./node_modules", "./.output", "./dist"]
 }

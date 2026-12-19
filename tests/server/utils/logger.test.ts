@@ -167,6 +167,7 @@ describe('logWideEvent', () => {
     vi.spyOn(Math, 'random').mockReturnValue(0.05)
     expect(emit(e, 'info')?.sample_rate).toBe(0.1)
 
+    vi.restoreAllMocks()
     vi.spyOn(Math, 'random').mockReturnValue(0.5)
     expect(emit(e, 'info')).toBeNull()
   })

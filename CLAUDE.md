@@ -6,7 +6,7 @@ reads the same rules. Read `ARCHITECTURE.md` before changing anything under `ser
 ## The project
 
 The website for E&T-dagene, a career fair run by students at NTNU: companies, events with
-registration, job listings, résumés and an admin panel. Nuxt 3 with server-side rendering, a Nitro
+registration, job listings, résumés and an admin panel. Nuxt 4 with server-side rendering, a Nitro
 API under `server/api`, Firebase Auth, Realtime Database and Cloud Storage. Bun is the package
 manager and script runner; Node 22 runs production.
 
